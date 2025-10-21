@@ -1,0 +1,3 @@
+[submodule "submodule"]
+	path = submodule
+	url = https://github.com/AaronC81/2025-10-21-submodule-test.git
